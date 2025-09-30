@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button
+      class="theme-toggle"
+      id="themeToggle"
+      title="Toggle Dark/Light Theme"
+    >
+      🌙
+    </button>
+
+    <main class="container">
+      <!-- header section with clear/reset button -->
+      <header>
+        <button class="clear-btn" id="resetBtn" aria-label="Reset stopwatch">
+          CLEAR
+        </button>
+      </header>
+
+      <!-- timer display with milliseconds  -->
+      <section class="timer-section">
+        <time class="timer-display" id="timerDisplay" datetime="PT0H0M0S">
+          00:00:00<span class="milliseconds">.00</span>
+        </time>
+      </section>
+
+      <!-- control btns -->
+      <section class="controls">
+        <button
+          class="start-stop-btn"
+          id="startStopBtn"
+          aria-label="Start or stop stopwatch"
+        >
+          start/stop
+        </button>
+      </section>
+
+      <!-- lap button and times -->
+      <section class="lap-section">
+        <button
+          class="lap-btn"
+          id="lapBtn"
+          disabled
+          aria-label="Record lap time"
+        >
+          LAP
+        </button>
+        <nav class="lap-times" id="lapTimes" aria-label="Lap times list"></nav>
+      </section>
+
+      <footer class="footer">
+        <p>Copyright &copy; 2025 Alt/SOE/025/3792</p>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
