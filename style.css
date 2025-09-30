@@ -1,0 +1,224 @@
+/* general page setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background: #a71313;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* container styling */
+.container {
+  text-align: center;
+  padding: 40px;
+  max-width: 500px;
+  width: 100%;
+}
+
+/* clear/reset btn styling */
+.clear-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: opacity 0.3s;
+  text-transform: uppercase;
+}
+
+.clear-btn:hover {
+  opacity: 0.8;
+}
+
+/* display styling */
+.timer-display {
+  font-size: 80px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  margin-bottom: 60px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* control btns */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.start-stop-btn {
+  width: 180px;
+  height: 140px;
+  border-radius: 70px;
+  background: linear-gradient(145deg, #eeb71e, #c59c20);
+  border: none;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 40px;
+  font-size: 20px;
+  font-weight: 400;
+  cursor: pointer;
+  box-shadow: 15px 15px 10px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+
+.start-stop-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(145deg, #f7dc95, #f0d06f);
+  color: #a71313;
+}
+
+.start-stop-btn:active {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* lap section styling */
+.lap-section {
+  margin-bottom: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.lap-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  color: white;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.lap-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.lap-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.lap-times {
+  margin-top: 20px;
+}
+
+.lap-item {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 12px 20px;
+  margin: 8px auto;
+  border-radius: 8px;
+  font-size: 18px;
+  max-width: 300px;
+  display: flex;
+  justify-content: space-between;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.lap-number {
+  font-weight: 600;
+}
+
+.milliseconds {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.footer p {
+  font-size: 0.8rem;
+  font-weight: 300;
+  opacity: 0.7;
+}
+
+/* theme toggle */
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(-90deg);
+}
+
+/* dark theme */
+body.dark-theme {
+  background: #1a1a2e;
+}
+
+body.dark-theme .start-stop-btn {
+  background: linear-gradient(145deg, #f5d889, #ecc961);
+}
+
+/* responsive design */
+@media (max-width: 600px) {
+  .timer-display {
+    font-size: 52px;
+    letter-spacing: 6px;
+  }
+
+  .start-stop-btn {
+    width: 150px;
+    height: 112px;
+    font-size: 17px;
+  }
+
+  .clear-btn {
+    font-size: 22px;
+    letter-spacing: 8px;
+  }
+
+  .theme-toggle {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  .lap-item {
+    font-size: 16px;
+    padding: 10px 15px;
+  }
+}
